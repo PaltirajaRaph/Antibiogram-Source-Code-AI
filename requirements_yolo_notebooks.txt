@@ -1,0 +1,30 @@
+# Minimal dependencies to run the YOLOv7/YOLOv9 preparation + training/eval notebooks
+# Tested constraints: YOLOv7 is sensitive to newer numpy versions
+
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+numpy>=1.18.5,<1.24.0
+pandas>=1.1.4
+scipy>=1.4.1
+
+matplotlib>=3.2.2
+seaborn>=0.11.0
+
+Pillow>=7.1.2
+opencv-python>=4.1.1
+PyYAML>=5.3.1
+requests>=2.23.0
+
+tqdm>=4.41.0
+psutil
+thop
+
+tensorboard>=2.4.1
+protobuf<4.21.3
+
+# PyTorch (CPU/GPU) note:
+# - On a fresh machine, prefer installing torch/torchvision from https://pytorch.org/get-started/locally/
+# - If you still want pip to try the default wheels, uncomment:
+# torch>=1.7.0
+# torchvision>=0.8.1

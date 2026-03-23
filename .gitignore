@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets (usually too big)
+dataset/
+
+# Outputs / runs
+outputs/
+**/runs/
+
+# External cloned repos (optional)
+external/
+
+# Model weights / binaries (keep out of GitHub; use downloads or Git LFS if needed)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+
+# OS / editor
+.DS_Store
+.vscode/
