@@ -1,10 +1,28 @@
 # Python
 .venv/
+**/.venv/
+**/.venv-*/
 __pycache__/
+**/__pycache__/
 *.pyc
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Local env files
+.env
+**/.env
+.env.*
+**/.env.*
+
+# Node / frontend
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+**/scripts/.backend-services.json
+App tugas akhir/App tugas akhir/Biotechnology App Dashboard/Biotechnology App Dashboard/void
+App tugas akhir/App tugas akhir/homography/$null
 
 # Datasets (usually too big)
 dataset/
@@ -12,6 +30,15 @@ dataset/
 # Outputs / runs
 outputs/
 **/runs/
+**/build/
+**/dist/
+**/.gradle/
+**/tmp_apk_*/
+**/verify_*/
+**/_rollback_backup_*/
+**/jdk-*/
+**/java17.zip
+**/android/local.properties
 
 # External cloned repos (optional)
 external/
@@ -25,4 +52,7 @@ external/
 
 # OS / editor
 .DS_Store
+.idea/
+**/.idea/
 .vscode/
+**/.vscode/
